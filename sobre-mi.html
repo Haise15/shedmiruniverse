@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Shedmir – Sobre mí</title>
+
+  <!-- Hace que el móvil use el ancho real de la pantalla -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">Shed<span>mir</span></div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="libros.html">Libros</a>
+        <!-- <a href="planetas.html">Planetas</a> -->
+        <a href="sobre-mi.html" class="active">Sobre mí</a>
+      </nav>
+	  <button id="theme-toggle" class="theme-toggle">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card about-layout">
+
+  <!-- FOTO -->
+  <div class="about-photo">
+    <img src="img/autor.jpg" alt="Foto de Francisco Javier García Díaz">
+  </div>
+
+  <!-- TEXTO -->
+  <div class="about-text">
+    <h1>Sobre mí</h1>
+
+    <p>
+      Francisco Javier García Díaz es un apasionado de los videojuegos narrativos,
+      especialmente los RPG y JRPG, que despertaron en él el deseo de crear sus propias historias.
+    </p>
+
+    <p>
+      Su fascinación por la cultura asiática lo llevó a viajar a Corea del Sur, donde la arquitectura
+      tradicional, los templos antiguos y el chamanismo local avivaron su imaginación e inspiraron parte
+      de los rituales presentes en su obra. También practica artes marciales, disciplina que le ha enseñado
+      la constancia necesaria para dar forma a su primera novela de fantasía.
+    </p>
+
+    <p>
+      Actualmente desarrolla el universo de <strong>Shedmir</strong>, donde sus influencias narrativas,
+      su interés por los mundos conectados y su amor por la fantasía épica se entrelazan en historias
+      cargadas de emoción, misticismo y conflicto.
+    </p>
+
+    <h2 style="margin-top:1.5rem;">Contacto</h2>
+
+    <div class="contact-block">
+      <p><strong>Correo:</strong> <a href="mailto:haneulfran@gmail.com">haneulfran@gmail.com</a></p>
+      <p><strong>Instagram:</strong> <a href="https://instagram.com/franhaneul" target="_blank">@franhaneul</a></p>
+    </div>
+  </div>
+
+</section>
+  </main>
+
+  <footer>
+    &copy; 2025 Francisco Javier García Díaz – Universo Shedmir.
+  </footer>
+    <script>
+  const toggle = document.getElementById("theme-toggle");
+
+  function updateButton() {
+    if (document.body.classList.contains("dark-mode")) {
+      toggle.textContent = "Modo claro";
+    } else {
+      toggle.textContent = "Modo oscuro";
+    }
+  }
+
+  // ======== CARGAR PREFERENCIA DEL USUARIO ========
+  const savedTheme = localStorage.getItem("theme");
+
+  if (savedTheme === "light") {
+    // El usuario pidió modo claro → activarlo
+    document.body.classList.remove("dark-mode");
+  } else {
+    // Por defecto (o si guardó "dark") → modo oscuro
+    document.body.classList.add("dark-mode");
+  }
+
+  updateButton();
+
+  // ======== BOTÓN PARA CAMBIAR DE MODO ========
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    // Guardar preferencia
+    if (document.body.classList.contains("dark-mode")) {
+      localStorage.setItem("theme", "dark");
+    } else {
+      localStorage.setItem("theme", "light");
+    }
+
+    updateButton();
+  });
+</script>
+
+</body>
+</html>

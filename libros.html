@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Shedmir – Libros</title>
+
+  <!-- Hace que el móvil use el ancho real de la pantalla -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+  <div class="header-inner">
+    <div class="logo">Shed<span>mir</span></div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="libros.html" class="active">Libros</a>
+      <!-- <a href="planetas.html">Planetas</a> -->
+      <a href="sobre-mi.html">Sobre mí</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle">Modo oscuro</button>
+  </div>
+</header>
+
+
+  <main>
+    <section class="card">
+      <h1>Libros de Shedmir</h1>
+      <p>
+        Cada libro se desarrolla en un rincón diferente de Shedmir. Haz clic en una portada
+        para leer la sinopsis, conocer algunos personajes y (próximamente) conseguir tu copia.
+      </p>
+
+      <div class="grid" style="margin-top: 1.5rem;">
+        <!-- Libro 1 -->
+        <div class="card-item">
+			<a href="velo-dragones.html">
+				<img src="img/cubierta-vod.png" alt="Portada de El velo de los dragones">
+				<h3>El velo de los dragones</h3>
+				<p>Primera parte de una trilogía épica ambientada en el planeta Tezhe.</p>
+			</a>
+		</div>
+
+
+        <!-- Libro 2 (ejemplo, duplica este bloque para más libros) -->
+       <!-- <div class="card-item">
+          <a href="libro-2.html">
+            <img src="img/libro-2.jpg" alt="Portada del libro 2">
+            <h3>Título del Libro 2</h3>
+            <p>
+              Otra frase gancho para el libro 2, con un tono diferente.
+            </p>
+          </a>
+        </div> -->
+
+        <!-- Más libros... -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Francisco Javier García Díaz – Universo Shedmir.
+  </footer>
+    <script>
+  const toggle = document.getElementById("theme-toggle");
+
+  function updateButton() {
+    if (document.body.classList.contains("dark-mode")) {
+      toggle.textContent = "Modo claro";
+    } else {
+      toggle.textContent = "Modo oscuro";
+    }
+  }
+
+  // ======== CARGAR PREFERENCIA DEL USUARIO ========
+  const savedTheme = localStorage.getItem("theme");
+
+  if (savedTheme === "light") {
+    // El usuario pidió modo claro → activarlo
+    document.body.classList.remove("dark-mode");
+  } else {
+    // Por defecto (o si guardó "dark") → modo oscuro
+    document.body.classList.add("dark-mode");
+  }
+
+  updateButton();
+
+  // ======== BOTÓN PARA CAMBIAR DE MODO ========
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    // Guardar preferencia
+    if (document.body.classList.contains("dark-mode")) {
+      localStorage.setItem("theme", "dark");
+    } else {
+      localStorage.setItem("theme", "light");
+    }
+
+    updateButton();
+  });
+</script>
+
+</body>
+</html>

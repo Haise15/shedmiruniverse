@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Shedmir – Universo narrativo</title>
+
+  <!-- Hace que el móvil use el ancho real de la pantalla -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">Shed<span>mir</span></div>
+      <nav>
+        <a href="index.html" class="active">Inicio</a>
+        <a href="libros.html">Libros</a>
+       <!-- <a href="planetas.html">Planetas</a> -->
+        <a href="sobre-mi.html">Sobre mí</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO PRINCIPAL ===== -->
+    <section class="card" style="animation: fadeIn 1s ease;">
+      <div class="hero">
+        <div>
+          <h1 style="margin-bottom:0.5rem;">¿Qué es el Shedmir?</h1>
+          <p>
+            Un universo antiguo y tumultuoso, donde ecos de dioses olvidados aún resuenan 
+            entre las estrellas. En sus vastas extensiones se alzan dos dominios opuestos, 
+            cuya existencia define el destino de todo lo que respira, sueña o teme.
+          </p>
+
+          <p>
+            En los territorios iluminados por Or, la luz fluye como un regalo divino: los mundos 
+            prosperan y sus habitantes viven bajo la mirada serena de fuerzas que aún recuerdan 
+            la compasión. Pero más allá de ese resplandor, cuando la luz se quiebra y da paso a 
+            las sombras, emerge Kaeha: regiones donde la realidad se vuelve áspera y despiadada, 
+            moldeada por dioses que han debido retorcer sus propias creaciones para resistir lo 
+            inevitable.
+          </p>
+
+          <p>
+            Shedmir es equilibrio y conflicto, nacimiento y desolación. Un universo que respira 
+            secretos… y solo insinúa los que está dispuesto a revelar.
+          </p>
+
+          <div style="margin-top: 1.5rem;">
+            <a href="libros.html" class="btn btn-primary">Ver mis libros</a>
+            <a href="sobre-mi.html" class="btn btn-ghost">Sobre mí</a>
+          </div>
+        </div>
+
+        <!-- Imagen decorativa opcional -->
+         <!-- 
+        <div class="hero-image">
+         <img src="img/crystal.png" alt="Decoración cristalina">
+        </div>
+        -->
+      </div>
+    </section>
+
+<!-- ===== LIBROS PUBLICADOS ===== -->
+<section class="card" id="publicados" style="margin-top:2rem; animation: fadeInUp 0.8s ease;">
+  <h2>Obras disponibles</h2>
+  <!--<p class="text-muted" style="margin-bottom:1rem;">Obras ya disponibles o en proceso de publicación.</p> -->
+
+  <div class="grid">
+    <div class="card-item">
+      <a href="velo-dragones.html">
+        <img src="img/cubierta-vod.png" alt="Portada de El velo de los dragones">
+        <h3>El velo de los dragones</h3>
+        <p>Primera parte de una trilogía épica ambientada en Tezhe.</p>
+      </a>
+    </div>
+<!-- AQUI VENDRAN LOS SIGUIENTES
+    <div class="card-item">
+      <a href="velo-dragones.html">
+        <img src="img/velo-dragones.jpg" alt="Portada de El velo de los dragones">
+        <h3>El velo de los dragones</h3>
+        <p>Primera parte de una trilogía épica ambientada en Tezhe.</p>
+      </a>
+    </div>
+-->
+    
+
+    <!-- Más libros aquí dentro, cada uno en su .card-item -->
+  </div>
+</section>
+
+<!-- ===== LIBROS EN DESARROLLO ===== -->
+<section class="card" style="margin-top:2rem; animation: fadeInUp 1.2s ease;">
+  <h2>En desarrollo</h2>
+  <p class="text-muted" style="margin-bottom:1rem;">Historias que forman parte del universo de Shedmir.</p>
+
+  <div class="grid">
+    <div class="card-item">
+      
+      <h3>El velo de los dragones II</h3>
+      <p class="text-muted">Estado: En escritura</p>
+
+      <!-- Barra de progreso -->
+      <div class="progress">
+        <div class="progress-bar" style="width: 10%;"></div>
+      </div>
+
+      <p class="text-muted" style="font-size:0.85rem; margin-top:0.35rem;">
+        10% completado
+      </p>
+
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    &copy; 2025 Francisco Javier García Díaz – Universo Shedmir.
+  </footer>
+
+   <script>
+  const toggle = document.getElementById("theme-toggle");
+
+  function updateButton() {
+    if (document.body.classList.contains("dark-mode")) {
+      toggle.textContent = "Modo claro";
+    } else {
+      toggle.textContent = "Modo oscuro";
+    }
+  }
+
+  // ======== CARGAR PREFERENCIA DEL USUARIO ========
+  const savedTheme = localStorage.getItem("theme");
+
+  if (savedTheme === "light") {
+    // El usuario pidió modo claro → activarlo
+    document.body.classList.remove("dark-mode");
+  } else {
+    // Por defecto (o si guardó "dark") → modo oscuro
+    document.body.classList.add("dark-mode");
+  }
+
+  updateButton();
+
+  // ======== BOTÓN PARA CAMBIAR DE MODO ========
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    // Guardar preferencia
+    if (document.body.classList.contains("dark-mode")) {
+      localStorage.setItem("theme", "dark");
+    } else {
+      localStorage.setItem("theme", "light");
+    }
+
+    updateButton();
+  });
+</script>
+
+
+</body>
+</html>
+

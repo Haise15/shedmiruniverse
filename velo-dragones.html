@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Shedmir – El Velo de los Dragones</title>
+
+  <!-- Hace que el móvil use el ancho real de la pantalla -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">Shed<span>mir</span></div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="libros.html" class="active">Libros</a>
+        <!-- <a href="planetas.html">Planetas</a> -->
+        <a href="sobre-mi.html">Sobre mí</a>
+      </nav>
+	  <button id="theme-toggle" class="theme-toggle">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="book-layout">
+        <!-- COLUMNA IZQUIERDA: PORTADA + METADATOS -->
+        <div>
+          <div class="book-cover">
+            <!-- Cambia la ruta de la imagen si usas otro nombre -->
+            <img src="img/cubierta-vod.png" alt="Portada de El velo de los dragones">
+          </div>
+
+          <div class="book-meta">
+            <p><strong>Serie / Universo:</strong> Trilogía de Tezhe – Libro I</p>
+            <p><strong>Género:</strong> Fantasía épica / fantasía oscura</p>
+            <p><strong>Público objetivo:</strong> Jóvenes adultos y adultos</p>
+            <p><strong>Extensión aproximada:</strong> 448 páginas</p>
+          </div>
+
+          <div class="meta-row">
+            <span class="tag">Dragones</span>
+            <span class="tag">Magia</span>
+            <span class="tag">Worldbuilding</span>
+            <span class="tag">Fantasía épica</span>
+            <span class="tag">Religión y fanatismo</span>
+          </div>
+
+          <!-- BOTÓN DE COMPRA (CUANDO LO TENGAS) -->
+          <a href="#" class="btn btn-primary">Próximamente: enlace de compra</a>
+        </div>
+
+        <!-- COLUMNA DERECHA: SINOPSIS + PERSONAJES + BLOQUE LIBREROS -->
+        <div>
+          <h1>El velo de los dragones</h1>
+          <p class="text-muted">
+            Primera parte de una trilogía ambientada en el planeta Tezhe,
+            dentro del universo de Shedmir.
+          </p>
+
+          <h2>Sinopsis</h2>
+          <p>
+            En los albores de un mundo dividido entre la luz y la sombra, dos dragones eternos,
+            Akunori y Sunanori, mantienen el equilibrio que separa la creación de la destrucción.
+            De ese frágil orden nacen los oníricos, guardianes de la voluntad de los dioses, y los
+            humanos, herederos de un poder que han olvidado.
+          </p>
+          <p>
+            Siglos después, la sacerdotisa Sango y su hermano Kaito, último guardián del clan de la
+            luna, emprenden una peregrinación sagrada marcada por una antigua promesa: mientras
+            el ritual se cumpla, el mal no despertará. Pero en las minas del sur, algo ha comenzado a
+            corromper las piedras espirituales; los hombres se transforman en bestias y las viejas
+            heridas entre razas vuelven a sangrar.
+          </p>
+          <p>
+            Entre dioses que callan, imperios que oprimen y sombras que resurgen, Sango y Kaito
+            deberán enfrentarse al enemigo que devora el mundo y al velo que separa la fe del
+            fanatismo, la lealtad del sacrificio y la luz de su propio abismo.
+          </p>
+          <p>
+            <em>El velo de los dragones</em> es una historia épica y emocional sobre el deber, el amor y el
+            precio de proteger aquello que se ama, donde cada batalla deja una huella y cada
+            juramento puede convertirse en condena.
+          </p>
+
+         <h2>Personajes principales</h2>
+
+<div class="characters-grid">
+  
+  <div class="character-card">
+  <img src="img/personajes/kaito.webp" alt="Kaito" loading="lazy">
+
+  <div class="character-info">
+    <strong class="character-name">KAITO</strong>
+
+    <p><strong>Raza:</strong> Onírico — Shaghan</p>
+
+    <p><strong>Descripción:</strong></p>
+    <p>
+      Kaito es un joven guerrero marcado por la pérdida, la disciplina y un sentido del 
+      deber que nunca pidió, pero que carga sin vacilar. Criado bajo las enseñanzas de su 
+      padre y de la sacerdotisa Rinbei, aprendió que proteger es más que alzar una espada: 
+      es levantarse incluso cuando ya no queda nada.
+    </p>
+    <p>
+      Su carácter es serio, reservado, pero en su interior existe una lealtad feroz hacia 
+      los pocos a quienes ama. La muerte de su hermana Sango fracturó su mundo, obligándolo 
+      a cuestionar su propio sendero. Sin embargo, esa herida también lo transformó, 
+      liberando una fuerza espiritual que había sido sellada durante años.
+    </p>
+    <p>
+      Kaito lucha no por gloria, sino por quienes no pueden hacerlo. Su mayor conflicto es 
+      consigo mismo: temer fallar, temer no ser suficiente… y aun así avanzar.
+    </p>
+  </div>
+</div>
+
+  <div class="character-card">
+  <img src="img/personajes/sango.webp" alt="Sango" loading="lazy">
+  
+  <div class="character-info">
+    <strong class="character-name">SANGO</strong>
+
+    <p><strong>Raza:</strong> Onírico — Shaghan</p>
+
+    <p><strong>Descripción:</strong></p>
+    <p>
+      Sango es luz en medio de un mundo quebrado. Como sacerdotisa, dedica su vida a ayudar 
+      sin distinción: humanos, oníricos, jóvenes, ancianos, fuertes o frágiles. Su compasión 
+      no es fingida; es parte de ella, tan natural como respirar.
+    </p>
+    <p>
+      Posee una sabiduría tranquila y una energía espiritual extraordinaria, pero nunca se 
+      consideró especial. Su fuerza radica en ver el valor de los demás, y en hacerlos creer 
+      en sí mismos. Por no hablar de su habilidad con las espadas.
+    </p>
+    <p>
+      A pesar de su cargo como sacerdotisa, es muy reservada y no le gusta ser el centro de 
+      atención.
+    </p>
+  </div>
+</div>
+
+<div class="character-card">
+  <img src="img/personajes/cho.webp" alt="Cho" loading="lazy">
+  
+  <div class="character-info">
+    <strong class="character-name">CHO</strong>
+
+    <p><strong>Raza:</strong> Onírico — Desconocido</p>
+
+    <p><strong>Descripción:</strong></p>
+    <p>
+      Cho es el corazón del grupo. Un onírico de gran tamaño y aún mayor ternura, cuya lealtad nace de una 
+      vida marcada por el rechazo… y la redención. Antes de conocer a los hermanos Sango y Kaito, vagaba 
+      solo y herido; fue gracias a un humano amable que aprendió que podía confiar, querer y ser querido. 
+      Tras la muerte de su primer dueño, encontró una nueva familia con los shaghan.
+    </p>
+    <p>
+      Aunque no habla, su lenguaje es puro: su presencia es refugio, su compañía es consuelo, su fuerza es 
+      inquebrantable cuando protege a quienes considera su manada.
+    </p>
+    <p>
+      Cho representa la inocencia que sobrevive al dolor, el compañero fiel que nunca abandona, el vínculo que 
+      sostiene a los protagonistas cuando todo lo demás se quiebra.
+    </p>
+  </div>
+</div>
+
+
+  <div class="character-card">
+  <img src="img/personajes/aira.webp" alt="Aira" loading="lazy">
+  
+  <div class="character-info">
+    <strong class="character-name">AIRA</strong>
+
+    <p><strong>Raza:</strong> Onírico — Gaedra</p>
+
+    <p><strong>Descripción:</strong></p>
+    <p>
+      Aira es un torbellino de emociones, impulsos y valentía. Un gaedra joven cuyo corazón 
+      es más grande que su cuerpo, y cuya lengua es incluso más rápida. Comenzará su viaje como 
+      un superviviente asustado, ocultando su miedo tras bromas y torpezas… pero el destino lo 
+      empujará hacia una responsabilidad inimaginable.
+    </p>
+    <p>
+      Su evolución lo conviertirá en uno de los pilares del grupo. Aira protege porque no 
+      soporta ver a nadie sufrir como él sufrió. En él conviven la inocencia y una determinación feroz.
+    </p>
+    <p>
+      Su mayor fuerza no es su poder espiritual, sino su empatía, capaz de levantar a otros incluso cuando 
+      él mismo está roto.
+    </p>
+  </div>
+</div>
+
+  <div class="character-card">
+  <img src="img/personajes/hinade.webp" alt="Hinade" loading="lazy">
+  
+  <div class="character-info">
+    <strong class="character-name">HINADE</strong>
+
+    <p><strong>Raza:</strong> Onírico — Desconocido</p>
+
+    <p><strong>Descripción:</strong></p>
+    <p>
+      Hinade es la calma en la tormenta. Fuerte, reflexiva y profundamente leal, combina una nobleza innata 
+      con una determinación inquebrantable. Pese a su apariencia serena, arrastra cicatrices emocionales de 
+      un pasado marcado por el rechazo y el juicio de otros.
+    </p>
+    <p>
+      Su escudo —tanto literal como emocional— es su forma de proteger lo que ama. Es la primera en dar un 
+      paso al frente y la última en retirarse, incluso cuando el miedo la consume por dentro.
+    </p>
+  </div>
+</div>
+
+  
+
+</div>
+
+          <h2>¿Dónde sucede la novela?</h2>
+          <p>
+            Tezhe es un mundo marcado por la dualidad: imperios que se alzan sobre templos antiguos,
+            minas del sur donde las piedras espirituales se corrompen y regiones donde la luz de los
+            dragones apenas atraviesa la niebla. Sobre su superficie conviven humanos, oníricos y
+            criaturas deformadas por un poder que nadie termina de comprender.
+          </p>
+          <p>
+            En este primer libro, Tezhe se presenta como un escenario vivo: la religiosidad, las tensiones
+            entre razas y el control de los recursos espirituales determinan la política y el destino de sus
+            personajes. Lo que comienza como una peregrinación sagrada se convierte en una lucha
+            contra aquello que devora el mundo desde dentro.
+          </p>
+
+          <!-- BLOQUE ESPECIAL PARA LIBREROS -->
+          <div class="block-libreros">
+            <h2>Información para libreros</h2>
+            <dl>
+              <dt>Formato</dt>
+              <dd>Tapa blanda / ebook</dd>
+
+              <dt>Extensión</dt>
+              <dd>448 páginas</dd>
+
+              <dt>ISBN</dt>
+              <dd>979-13-7029-335-2</dd>
+
+              <dt>Trilogía</dt>
+              <dd>Primera entrega de una trilogía de fantasía oscura y espiritual ambientada en el universo 
+                de Tezhe, centrada en el origen de los guardianes, el colapso del antiguo orden y la ruptura 
+                del velo que separa lo mortal de lo divino.</dd>
+
+              <dt>Temática</dt>
+              <dd>
+                Dragones primordiales, religión y fanatismo, corrupción espiritual, instituciones rotas, 
+                sacrificio y vínculos familiares. Una historia sobre identidad, pérdida y el peso del deber 
+                en un mundo marcado por dioses impredecibles y ciclos que buscan repetirse.
+              </dd>
+
+              <dt>Ideal para</dt>
+              <dd>
+                Lectores de fantasía épica con carga emocional, sistemas espirituales complejos, construcción 
+                de mundo profunda y personajes con arcos intensos. Especialmente dirigido a quienes disfrutan 
+                de relatos donde las decisiones personales arrastran consecuencias mitológicas y morales.
+              </dd>
+
+              <dt>Comparables</dt>
+              <dd>
+                Adecuado para lectores de fantasía centrada en personajes y mitología profunda, en la línea de 
+                la Princesa Mononoke (por su relación con la naturaleza y la moralidad ambigua), La primera ley 
+                de Joe Abercrombie (por el tratamiento de las instituciones corruptas y el crecimiento de personajes 
+                marcados por la pérdida) y Mistborn de Brandon Sanderson (por su mitología íntima y coherente, poderes 
+                que nacen de la conexión entre alma y mundo, y la constante tensión entre el derrumbe de viejos órdenes 
+                y la aparición de nuevas fuerzas).
+              </dd>
+            </dl>
+
+            <p class="text-muted" style="margin-top: 0.8rem;">
+              Si eres librero/a y te interesa este título o la trilogía completa, puedes contactar conmigo
+              desde la sección “Sobre mí” para ejemplares, presentaciones o información adicional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <footer>
+    &copy; 2025 Francisco Javier García Díaz – Universo Shedmir.
+  </footer>
+
+  <!-- LIGHTBOX para imágenes (HTML primero) -->
+  <div id="img-lightbox" class="lightbox">
+    <img src="" alt="Imagen ampliada" id="lightbox-img">
+  </div>
+
+  <script>
+  const toggle = document.getElementById("theme-toggle");
+
+  function updateButton() {
+    if (document.body.classList.contains("dark-mode")) {
+      toggle.textContent = "Modo claro";
+    } else {
+      toggle.textContent = "Modo oscuro";
+    }
+  }
+
+  // ======== CARGAR PREFERENCIA DEL USUARIO ========
+  const savedTheme = localStorage.getItem("theme");
+
+  if (savedTheme === "light") {
+    // El usuario pidió modo claro → activarlo
+    document.body.classList.remove("dark-mode");
+  } else {
+    // Por defecto (o si guardó "dark") → modo oscuro
+    document.body.classList.add("dark-mode");
+  }
+
+  updateButton();
+
+  // ======== BOTÓN PARA CAMBIAR DE MODO ========
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    // Guardar preferencia
+    if (document.body.classList.contains("dark-mode")) {
+      localStorage.setItem("theme", "dark");
+    } else {
+      localStorage.setItem("theme", "light");
+    }
+
+    updateButton();
+  });
+</script>
+
+
+  <!-- Script lightbox personajes -->
+  <script>
+    // Abrir lightbox al pulsar una imagen de personaje
+    document.querySelectorAll('.character-card img').forEach(img => {
+      img.addEventListener('click', () => {
+        const lightbox = document.getElementById('img-lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+
+        lightboxImg.src = img.src;
+        lightbox.style.display = 'flex';
+      });
+    });
+
+    // Cerrar lightbox al hacer clic fuera de la imagen
+    document.getElementById('img-lightbox').addEventListener('click', (e) => {
+      if (e.target.id === 'img-lightbox') {
+        e.target.style.display = 'none';
+      }
+    });
+  </script>
+
+</body>
+</html>
